@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu | HEHE Bakery</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <!-- Chỉ cần 1 link Font Awesome là đủ -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header top -->
+  <header class="header-top">
+    <div class="container">
+      <div class="logo">
+        <img src="images/logo.png" alt="Bakery" height="50">
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Tìm kiếm...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+
+      <div class="contact">
+        <i class="fas fa-phone"></i> 0919632288
+      </div>
+
+      <div class="account">
+        <a href="#">Hệ thống 15 cửa hàng</a> |
+        <a href="#">Tài khoản</a> |
+        <a href="checkout.html"><i class="fas fa-shopping-cart"></i> (<span id="cart-count">0</span>)</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html" class="active">Trang chủ</a></li>
+      <li><a href="menu.html">Bánh Mỳ</a></li>
+      <li><a href="menu2.html">Bánh sinh nhật</a></li>
+      <li><a href="menu3.html">Bánh Ngọt</a></li>
+      <li>
+        <a href="menu4.html">Cookies &amp; Minicake</a>
+        <ul class="dropdown">
+          <li><a href="menu5.html">Cookies</a></li>
+          <li><a href="menu6.html">Mini Cake</a></li>
+          <li><a href="menu7.html">Petit</a></li>
+          <li><a href="menu8.html">CARAMEN</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- BẮT ĐẦU PHẦN NỘI DUNG -->
+  <main class="page-main">
+    <div>
+      <h5 class="title">Danh mục sản phẩm</h5>
+    </div>
+
+    <div class="product-grid">
+      <!-- Sản phẩm 1 -->
+      <div class="product-card">
+        <img src="mintcookie.jpg" alt="" />
+        <h3>ND01</h3>
+        <p>Bánh Quy Bạc Hà </p>
+        <span class="price">48.000₫</span>
+        <button class="open-modal-btn"
+          data-name="Bánh Quy Bạc Hà "
+          data-price="48.000₫"
+          data-img="mintcookie.jpg">Xem chi tiết</button>
+      </div>
+
+      <!-- Sản phẩm 2 -->
+      <div class="product-card">
+        <img src="socolacookie.jpg" alt="Bánh Sừng Bò">
+        <h3>ND120</h3>
+        <p>Bánh Quy Chocolate</p>
+        <span class="price">3.000.000₫</span>
+        <button class="open-modal-btn"
+          data-name="Bánh Quy Chocolate"
+          data-price="3.000.000₫"
+          data-img="socolacookie.jpg">Xem chi tiết</button>
+      </div>
+
+      <!-- Sản phẩm 3 -->
+      <div class="product-card">
+        <img src="cookiebutter.jpg" alt="ND180">
+        <h3>ND180</h3>
+        <p> Bánh Quy Bơ </p>
+        <span class="price">7.000.000₫</span>
+        <button class="open-modal-btn"
+          data-name="Bánh Quy Bơ"
+          data-price="7.000.000₫"
+          data-img="cookiebutter.jpg">Xem chi tiết</button>
+      </div>
+
+      <!-- Sản phẩm 4 -->
+      <div class="product-card">
+        <img src="cookie1.jpg" alt="ND200">
+        <h3>ND200</h3>
+        <p>Bánh Quy Huế Thời Pháp Thuộc</p>
+        <span class="price">700.000₫</span>
+        <button class="open-modal-btn"
+          data-name="Bánh Quy Huế Thời Pháp Thuộc"
+          data-price="700.000₫"
+          data-img="cookie1.jpg">Xem chi tiết</button>
+      </div>
+    </div>
+  </main>
+  <!-- KẾT THÚC PHẦN NỘI DUNG -->
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h4>Về HEHE Bakery</h4>
+        <p>Chuyên cung cấp bánh trung thu, bánh sinh nhật, bánh ngọt cao cấp với hơn 300 cửa hàng tại Hà Nội.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Liên hệ</h4>
+        <p><i class="fas fa-map-marker-alt"></i> UNICEF Trần Quốc Hoàn, Hà Nội</p>
+        <p><i class="fas fa-phone"></i> 0919 632 288</p>
+        <p><i class="fas fa-envelope"></i> laiminhdzqua@gmail.com</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Liên kết nhanh</h4>
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="menu.html">Bánh Trung Thu</a></li>
+          <li><a href="about.html">Giới thiệu</a></li>
+          <li><a href="checkout.html">Thanh toán</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Kết nối với chúng tôi</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; HEHE Bakery</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
